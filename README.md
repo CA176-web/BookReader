@@ -6,11 +6,11 @@ Windows x64 中文离线阅读分享包，将 Obsidian 与四个阅读插件放�
 
 ## 下载与安装
 
-打开 **[V28 完整软件下载页](https://github.com/CA176-web/BookReader/releases/tag/v1.22.0-share.28)**，在 Assets 中下载 `BookReader阅读软件_无书籍离线分享包_V28.zip`，约 155 MiB。
+打开 **[V28 完整软件下载页](https://github.com/CA176-web/BookReader/releases/tag/v1.22.0-share.28)**，在 Assets 中下载 `BookReader_Windows_x64_Offline_NoBooks_V28.zip`，约 155 MiB。
 
 GitHub 自动生成的 **Source code (zip / tar.gz)** 只含本仓库的发布资料。安装软件需要上面的完整分享包，它包含主程序、插件和空书库模板。
 
-1. 核对 [ZIP 的 SHA-256](checksums/BookReader分享包_SHA256_V28.txt)，完整解压下载文件。
+1. 核对 [ZIP 的 SHA-256](checksums/BookReader_SHA256_V28.txt)，完整解压下载文件。
 2. 进入 `BookReader_1.22.0_Windows_x64` 目录，阅读 `README_先读我_V28.txt`，校验 `SHA256SUMS.json`。
 3. 在该目录打开 Windows PowerShell，运行：
 

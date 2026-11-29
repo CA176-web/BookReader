@@ -6,7 +6,8 @@
   "shareRevision": 28,
   "platform": "Windows 10/11 x64",
   "asset": {
-    "fileName": "BookReader阅读软件_无书籍离线分享包_V28.zip",
+    "fileName": "BookReader_Windows_x64_Offline_NoBooks_V28.zip",
+    "originalFileName": "BookReader阅读软件_无书籍离线分享包_V28.zip",
     "bytes": 162500294,
     "sha256": "545f8646cb63d36f7bf6b876267f8cdc33d4edb4d67c84af28d5f2f5148f711f",
     "includedBooks": 0

@@ -4,13 +4,13 @@
 
 ## 下载文件
 
-- `BookReader阅读软件_无书籍离线分享包_V28.zip`：完整运行文件和安装材料，162,500,294 字节，约 155 MiB。
-- `BookReader分享包_SHA256_V28.txt`：上述原始 ZIP 的 SHA-256 校验值。
+- `BookReader_Windows_x64_Offline_NoBooks_V28.zip`：完整运行文件和安装材料，162,500,294 字节，约 155 MiB。
+- `BookReader_SHA256_V28.txt`：上述原始 ZIP 的 SHA-256 校验值。
 
 请下载上面的完整分享包。页面自动生成的 Source code 压缩包只包含仓库中的文档、校验清单和脚本查阅副本。
 
 ```text
-545f8646cb63d36f7bf6b876267f8cdc33d4edb4d67c84af28d5f2f5148f711f  BookReader阅读软件_无书籍离线分享包_V28.zip
+545f8646cb63d36f7bf6b876267f8cdc33d4edb4d67c84af28d5f2f5148f711f  BookReader_Windows_x64_Offline_NoBooks_V28.zip
 ```
 
 ## 安装
