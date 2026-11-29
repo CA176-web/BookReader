@@ -1,0 +1,18 @@
+# 完整软件 ZIP 作为 GitHub Release 附件发布。
+*.zip
+*.7z
+*.exe
+*.dll
+payload/
+template/
+
+# 个人书库、独立配置及备份不进入仓库。
+.obsidian/
+书籍/
+阅读统计/
+Book Reader数据/
+profile/
+backups/
+*.tmp
+Thumbs.db
+.DS_Store

@@ -1,0 +1,527 @@
+{
+  "packageVersion": "1.22.0",
+  "shareRevision": 28,
+  "platform": "Windows x64",
+  "files": [
+    {
+      "path": "AI安装指令_V28.txt",
+      "bytes": 1057,
+      "sha256": "fc0c7c46504dcbf28b2d0ca7b75fe8639a8cc389a32c727a66d39801c71d8172"
+    },
+    {
+      "path": "Install-BookReader.ps1",
+      "bytes": 10048,
+      "sha256": "ada63206124e0bf3a69346942ed10a0be97e8eb912f3114b42b82f3e0fbc8dec"
+    },
+    {
+      "path": "payload/Obsidian/chrome_100_percent.pak",
+      "bytes": 119968,
+      "sha256": "8ea8c3da3b60fe3cf96cc041c9863fc6f8fb4bed573b43a363d9e96f1a5eb6ba"
+    },
+    {
+      "path": "payload/Obsidian/chrome_200_percent.pak",
+      "bytes": 197152,
+      "sha256": "0f66a6ed9a10447cfcbf10e3f91ca762784eaeabfe8539ef7f609f0f6342b2eb"
+    },
+    {
+      "path": "payload/Obsidian/d3dcompiler_47.dll",
+      "bytes": 4746512,
+      "sha256": "2bdd9e045254a2b6b933421cda7b0f0dd4f629ba34bebb6f0fb28a83b1faac26"
+    },
+    {
+      "path": "payload/Obsidian/dxcompiler.dll",
+      "bytes": 25625872,
+      "sha256": "15cec6c5401455ce7168fdd6c9b6fcad0b1012b813e10fd2231950d42d020136"
+    },
+    {
+      "path": "payload/Obsidian/dxil.dll",
+      "bytes": 1514768,
+      "sha256": "ead1e1f71b467fa7ec733434cb29babb3ca8796ad7723335fd36c74a40d3ba44"
+    },
+    {
+      "path": "payload/Obsidian/ffmpeg.dll",
+      "bytes": 3076880,
+      "sha256": "11012d51b4a41b784673e7ecb562bb3a2f37fe9fdc252a4960740695d73bef10"
+    },
+    {
+      "path": "payload/Obsidian/icudtl.dat",
+      "bytes": 10824576,
+      "sha256": "e1ed8f674bb8449731b79cae956042da59f9ecbd37c8d3f86586a22b4836e5b2"
+    },
+    {
+      "path": "payload/Obsidian/libEGL.dll",
+      "bytes": 483600,
+      "sha256": "ac4d98fb4394bef477a7893a643d5a03761a413dbe8ed7f03840fa8fb24dbdcf"
+    },
+    {
+      "path": "payload/Obsidian/libGLESv2.dll",
+      "bytes": 8093456,
+      "sha256": "22b3720b8eb40461f52f95fa30ffc9c9cc3d25669b980a962075ebcd26593e59"
+    },
+    {
+      "path": "payload/Obsidian/LICENSE.electron.txt",
+      "bytes": 1096,
+      "sha256": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d"
+    },
+    {
+      "path": "payload/Obsidian/LICENSES.chromium.html",
+      "bytes": 20313960,
+      "sha256": "c971fa90cb787337e9df73773f3b43cd5621f035e53cded439bd927b3b759e0c"
+    },
+    {
+      "path": "payload/Obsidian/locales/af.pak",
+      "bytes": 614017,
+      "sha256": "dcf39c3edbb6b0a625baee0263a9b426eadd1a6d1bfbf03a209501a18bc4b0e4"
+    },
+    {
+      "path": "payload/Obsidian/locales/am.pak",
+      "bytes": 994699,
+      "sha256": "b1d444f2346105a6e15f9b14fc5653e1edaa2b435290fb8f1238347a4d4ca8f9"
+    },
+    {
+      "path": "payload/Obsidian/locales/ar.pak",
+      "bytes": 1096145,
+      "sha256": "0baa84907ae148d2fc772cdd6c62dbeedfcc45aa4bc67c9d7164906ff0c69247"
+    },
+    {
+      "path": "payload/Obsidian/locales/bg.pak",
+      "bytes": 1138139,
+      "sha256": "e4a5bea23a26a06af611a7cb518b22a1d53ec5df45a6322f0e264b99c7318441"
+    },
+    {
+      "path": "payload/Obsidian/locales/bn.pak",
+      "bytes": 1461103,
+      "sha256": "8e4aebe835b6b46f31c4a902e833d645cfe2990dcf354d1d3c5851e468b4c277"
+    },
+    {
+      "path": "payload/Obsidian/locales/ca.pak",
+      "bytes": 692259,
+      "sha256": "8a472eabdc3f30d94c56367d526f6d345ad65732827097aac747438f233a536f"
+    },
+    {
+      "path": "payload/Obsidian/locales/cs.pak",
+      "bytes": 718691,
+      "sha256": "5804ba5b76974b48b15922cf91c3e9dbbf549e2d88218dc767e4650520503135"
+    },
+    {
+      "path": "payload/Obsidian/locales/da.pak",
+      "bytes": 644715,
+      "sha256": "57f4637094de41122da569415c16c5524794bc90aa3af226da14703d04981db0"
+    },
+    {
+      "path": "payload/Obsidian/locales/de.pak",
+      "bytes": 693336,
+      "sha256": "4919ce127533d3cac698d837306161c00cf69ce30f9fa4b25b80fda171d78f89"
+    },
+    {
+      "path": "payload/Obsidian/locales/el.pak",
+      "bytes": 1251062,
+      "sha256": "48d430dca8785ce24fc605851b2bb739164b8e5fb5588909329a82e58f6902d0"
+    },
+    {
+      "path": "payload/Obsidian/locales/en-GB.pak",
+      "bytes": 559903,
+      "sha256": "7d3f5c381b1ec39bc57d6cee58f9bd69be9b36aa98ffca0b94e81f4df92e5388"
+    },
+    {
+      "path": "payload/Obsidian/locales/en-US.pak",
+      "bytes": 566095,
+      "sha256": "74404352908184e834397df60b238f23462e77d69ac4136b4f20af2db6191436"
+    },
+    {
+      "path": "payload/Obsidian/locales/es-419.pak",
+      "bytes": 683097,
+      "sha256": "cd173ec7abdc3609b8ea33764fa8e106147121ee2d262cf5aef22d50fd386fb9"
+    },
+    {
+      "path": "payload/Obsidian/locales/es.pak",
+      "bytes": 679701,
+      "sha256": "9ff88eabacab95f8bbef9e95f63d3619fa8d640ec03523d80abb26243b059a65"
+    },
+    {
+      "path": "payload/Obsidian/locales/et.pak",
+      "bytes": 620420,
+      "sha256": "0292298736847491828465a3dcf04cf4a0d9bd63d4b1a9d183c7eeb389343d26"
+    },
+    {
+      "path": "payload/Obsidian/locales/fa.pak",
+      "bytes": 1026888,
+      "sha256": "61323fafa841e5cb977e80d27b2c2746ab3eee7fdeec4e9312915d9e0c45b52e"
+    },
+    {
+      "path": "payload/Obsidian/locales/fi.pak",
+      "bytes": 632436,
+      "sha256": "0535e2acd4517ce8099aa0a4a3e562af37ca6a699faca1de3b348b8bfacf2a8b"
+    },
+    {
+      "path": "payload/Obsidian/locales/fil.pak",
+      "bytes": 715769,
+      "sha256": "f9e86324deee168d160a51402588da9987646c8c5899b76b6255d7e3a46a7bb5"
+    },
+    {
+      "path": "payload/Obsidian/locales/fr.pak",
+      "bytes": 738348,
+      "sha256": "843d7236fef5375ef08b9af9eb7e443ecafe0593deebc18a45ba5cf67a3a1f00"
+    },
+    {
+      "path": "payload/Obsidian/locales/gu.pak",
+      "bytes": 1443762,
+      "sha256": "34e4d54d66a0b0471542ee76c55cc9d3b27fcaf15cdf63c3d7e7b46cfdfb3f4f"
+    },
+    {
+      "path": "payload/Obsidian/locales/he.pak",
+      "bytes": 898800,
+      "sha256": "75fbe196eda1791775243822da4e7f9737710f627b6ee27cc4c6d975865ea7cd"
+    },
+    {
+      "path": "payload/Obsidian/locales/hi.pak",
+      "bytes": 1529643,
+      "sha256": "7557c5d5b46c8ff4ebc159bbdf0477d28e4baa7c3bedcb947d59028301ff21e6"
+    },
+    {
+      "path": "payload/Obsidian/locales/hr.pak",
+      "bytes": 691185,
+      "sha256": "9ef77921560c91e5d6e42df6504589b8b7efb84c9b5119ac51e9a10d8c83a089"
+    },
+    {
+      "path": "payload/Obsidian/locales/hu.pak",
+      "bytes": 738546,
+      "sha256": "31e407f43bbd0cd0692755f961bb39d10af1f9f0af205455dd70fb4c7eeb85a5"
+    },
+    {
+      "path": "payload/Obsidian/locales/id.pak",
+      "bytes": 612462,
+      "sha256": "e7957c9c58f890b5d053ea50c5fcb4b66cbc3c47478c42a5962810cb15814249"
+    },
+    {
+      "path": "payload/Obsidian/locales/it.pak",
+      "bytes": 669241,
+      "sha256": "4b06d5f8a4f75b3122bc3f1c54af59eadf6117507758d4efbcb5f1f88f322e61"
+    },
+    {
+      "path": "payload/Obsidian/locales/ja.pak",
+      "bytes": 815509,
+      "sha256": "89178f1acd5af747dde41399ba0c1e229eb53e2800d4b15ea2d9f3358e69edd3"
+    },
+    {
+      "path": "payload/Obsidian/locales/kn.pak",
+      "bytes": 1661701,
+      "sha256": "9744dbadbb7c31cc6393a0682daf91045be270bab934dff7dbad79b76287616e"
+    },
+    {
+      "path": "payload/Obsidian/locales/ko.pak",
+      "bytes": 694030,
+      "sha256": "fa24cc7d4089c81247ed9d5e81d8b67890a09a82ff6d450fe94a654374a2a46e"
+    },
+    {
+      "path": "payload/Obsidian/locales/lt.pak",
+      "bytes": 752001,
+      "sha256": "bc5d99751f1b252ed074bfc4bf6dc94321b3f785a0a0d4300209acae40220f74"
+    },
+    {
+      "path": "payload/Obsidian/locales/lv.pak",
+      "bytes": 749059,
+      "sha256": "e91342ed84e1847968b40194250b4d76bbd2ea13133675b8b099dca45ee0f197"
+    },
+    {
+      "path": "payload/Obsidian/locales/ml.pak",
+      "bytes": 1705593,
+      "sha256": "b813f87ec80ffb496413949ef7bc8208db6fb7ceaaf88145f160bf8abcfe2f01"
+    },
+    {
+      "path": "payload/Obsidian/locales/mr.pak",
+      "bytes": 1415199,
+      "sha256": "fa87d519a8545b2748c52ccd7704b320877b2d03385991ceabe75c2745200331"
+    },
+    {
+      "path": "payload/Obsidian/locales/ms.pak",
+      "bytes": 644669,
+      "sha256": "2ab44645c1ed7b68c9121ee0ab9cdf8c7b9d1721d131b08f258b8a85b8ed0af0"
+    },
+    {
+      "path": "payload/Obsidian/locales/nb.pak",
+      "bytes": 616327,
+      "sha256": "8eaa23c418a3fafb9e85b5445e73fb2f5e13be1f033ff2487c4081148aaa2f4e"
+    },
+    {
+      "path": "payload/Obsidian/locales/nl.pak",
+      "bytes": 642143,
+      "sha256": "432dcf6ae7f418986244ed3c953aa36176fce7218de4e48158213389594e7dcd"
+    },
+    {
+      "path": "payload/Obsidian/locales/pl.pak",
+      "bytes": 717729,
+      "sha256": "5e47475490d1514e3670c44f55a2061672c8e7f6219211b3d907bacbe5aa0a5c"
+    },
+    {
+      "path": "payload/Obsidian/locales/pt-BR.pak",
+      "bytes": 673197,
+      "sha256": "0be502c6b71b94ccd76b30a0b8ce3a816d7223ab1d4c0a81c150df0cf3fc43f5"
+    },
+    {
+      "path": "payload/Obsidian/locales/pt-PT.pak",
+      "bytes": 676984,
+      "sha256": "98daa1072e7c405e3f5e030bfe25ef1e12b31a96e0b1db245d6805a564390f75"
+    },
+    {
+      "path": "payload/Obsidian/locales/ro.pak",
+      "bytes": 702574,
+      "sha256": "da5c79d06ae972aa460724ef378f91bf4afda911b167a896963f6e0d4daf9aec"
+    },
+    {
+      "path": "payload/Obsidian/locales/ru.pak",
+      "bytes": 1163483,
+      "sha256": "e4236ef1cad608c76dc1594645c345feb3459f8ccdcdf4ed2f5b33ba188dabeb"
+    },
+    {
+      "path": "payload/Obsidian/locales/sk.pak",
+      "bytes": 730264,
+      "sha256": "ca41ac3e8b3352f1bdd66ce54afaddfaf86c1cebfd5bfa3e82a23bded674a83f"
+    },
+    {
+      "path": "payload/Obsidian/locales/sl.pak",
+      "bytes": 699179,
+      "sha256": "2bc385d457dc844794f9396458c4090e6233afec5a08b4a5a92e45ef31e07b78"
+    },
+    {
+      "path": "payload/Obsidian/locales/sr.pak",
+      "bytes": 1075898,
+      "sha256": "c3b4a5aba1e86ea0088e5c33002bb055ed567840b2859b277014be0a7283013e"
+    },
+    {
+      "path": "payload/Obsidian/locales/sv.pak",
+      "bytes": 624021,
+      "sha256": "3af85c15ce3e76344404c37325a60932ce53763539c8cd8b3120424f709f73de"
+    },
+    {
+      "path": "payload/Obsidian/locales/sw.pak",
+      "bytes": 660623,
+      "sha256": "a806d782b21930ec6243b8e5b393e7fa970ce9d297e96b02e6596fa6ce6c8a86"
+    },
+    {
+      "path": "payload/Obsidian/locales/ta.pak",
+      "bytes": 1696711,
+      "sha256": "516660683214c01341300fa8d15c7e39aecc38792b76fe74bdcc464024f4294f"
+    },
+    {
+      "path": "payload/Obsidian/locales/te.pak",
+      "bytes": 1571940,
+      "sha256": "5439181ded31f8cc5dbcc1eed358753d4b7449ad29380baabe4cb893d8751a06"
+    },
+    {
+      "path": "payload/Obsidian/locales/th.pak",
+      "bytes": 1320867,
+      "sha256": "946b4a45a9d43b15359927f33307fc35f50d7e880f02890b07bdfd1160f2db59"
+    },
+    {
+      "path": "payload/Obsidian/locales/tr.pak",
+      "bytes": 672669,
+      "sha256": "98151ed08e518b76f33cf20926717e0d8e28d8e4eb111e0c6e33b95c8acaa99e"
+    },
+    {
+      "path": "payload/Obsidian/locales/uk.pak",
+      "bytes": 1172739,
+      "sha256": "6cdfc2782df67c0b72962fc62d2c2eb8d93102255115dae093dde530e345c643"
+    },
+    {
+      "path": "payload/Obsidian/locales/ur.pak",
+      "bytes": 1010270,
+      "sha256": "d57cd219249e207d34c21a619935d0f0a7814a0ccdd36051a42400c60a599e47"
+    },
+    {
+      "path": "payload/Obsidian/locales/vi.pak",
+      "bytes": 799770,
+      "sha256": "37f2c01a308ad8bb93d9525d81480880f97d54191dbe7c1c1e75aa9fcf009450"
+    },
+    {
+      "path": "payload/Obsidian/locales/zh-CN.pak",
+      "bytes": 571748,
+      "sha256": "e2c2d278e66e1cd806f707259fabf8fed43f0e2e04edb23e4808c46fb872d8d7"
+    },
+    {
+      "path": "payload/Obsidian/locales/zh-TW.pak",
+      "bytes": 564374,
+      "sha256": "f4c2f92b0de0326377b7d441fab0fe7441ab3d09c188c530445c210a88377234"
+    },
+    {
+      "path": "payload/Obsidian/Obsidian.com",
+      "bytes": 22800,
+      "sha256": "759b7591a9f680ac22f2b2aafab60dfe2c3a8e35bbe670cd48cb6d46fc61ab35"
+    },
+    {
+      "path": "payload/Obsidian/Obsidian.exe",
+      "bytes": 238317328,
+      "sha256": "c49cdc4621c3817e52c525517ae9698646002b68577ff58e787464e057167fcb"
+    },
+    {
+      "path": "payload/Obsidian/resources/app.asar",
+      "bytes": 73446,
+      "sha256": "57ef210c4e901f2f91f27f2365bdc082b8527a176b03a630921aabf1f888010b"
+    },
+    {
+      "path": "payload/Obsidian/resources/app.asar.unpacked/node_modules/btime/binding.node",
+      "bytes": 151312,
+      "sha256": "f09c99e82754234089a99ac997ead64edbcf3beaaecc092483b6831247b1db74"
+    },
+    {
+      "path": "payload/Obsidian/resources/app.asar.unpacked/node_modules/btime/index.js",
+      "bytes": 1726,
+      "sha256": "7ade5c334d6eb8a2e5ef8b6d52c5396641903af30c3c2ceda5e4934e3b88f35c"
+    },
+    {
+      "path": "payload/Obsidian/resources/app.asar.unpacked/node_modules/btime/package.json",
+      "bytes": 410,
+      "sha256": "3d1b2ada26115c27c64701e0baadd9d84143c0d2408c4d3a1d1a89c098e32cdb"
+    },
+    {
+      "path": "payload/Obsidian/resources/app.asar.unpacked/node_modules/get-fonts/binding.node",
+      "bytes": 157456,
+      "sha256": "4007f8d515e9767d04927d2a44035fdadb102c5e3e9a0e4768c8c3435e919a57"
+    },
+    {
+      "path": "payload/Obsidian/resources/app.asar.unpacked/node_modules/get-fonts/index.js",
+      "bytes": 115,
+      "sha256": "b44255cd3525bf6596a184d6d4db62c54be16826ac35c9384ead5f6a815a1b47"
+    },
+    {
+      "path": "payload/Obsidian/resources/app.asar.unpacked/node_modules/get-fonts/package.json",
+      "bytes": 342,
+      "sha256": "eb2f11162e7cc9b7743db6190293027941af38421b2103a70e6d355e6df355bc"
+    },
+    {
+      "path": "payload/Obsidian/resources/obsidian.asar",
+      "bytes": 24715194,
+      "sha256": "42bf7f34782752f159d63c17ac6bac4ad01dd55709578f9879f76f8295abb2eb"
+    },
+    {
+      "path": "payload/Obsidian/resources.pak",
+      "bytes": 7237176,
+      "sha256": "90bc85491e9ce108984fb98c65b2273b80e025f22f9a971f100c828c869b9d50"
+    },
+    {
+      "path": "payload/Obsidian/snapshot_blob.bin",
+      "bytes": 365952,
+      "sha256": "4a6c21b16c68fd1f91c0747ce93b5f1395e9e7440fbf78e20eb6bcd31de0469d"
+    },
+    {
+      "path": "payload/Obsidian/v8_context_snapshot.bin",
+      "bytes": 740504,
+      "sha256": "0ea507916d79f400bcd446b491e343a50426200152c948081b9e3224467c5507"
+    },
+    {
+      "path": "payload/Obsidian/vk_swiftshader.dll",
+      "bytes": 5521168,
+      "sha256": "64e35ba1a3ad9143b8decb4ffece7ce9e046b4ad9133f94aff03f4c6d3835f31"
+    },
+    {
+      "path": "payload/Obsidian/vk_swiftshader_icd.json",
+      "bytes": 106,
+      "sha256": "32d83ff113fef532a9f97e0d2831f8656628ab1c99e9060f0332b1532839afd9"
+    },
+    {
+      "path": "payload/Obsidian/vulkan-1.dll",
+      "bytes": 939792,
+      "sha256": "77006a259f7a1ffb54d44fb593593f0cbe91b0e72499edc7f9f87f4791171338"
+    },
+    {
+      "path": "payload/plugins/book-reader-auto-stats/main.js",
+      "bytes": 814443,
+      "sha256": "d95cb57c0e465b73f36df02b71ee4228df80877840c80fdc3d0a62fb049e899e"
+    },
+    {
+      "path": "payload/plugins/book-reader-auto-stats/manifest.json",
+      "bytes": 477,
+      "sha256": "e49fb4968f34f61d8e97979d820b1842a055dd84fd39f65bb939a3191844b765"
+    },
+    {
+      "path": "payload/plugins/book-reader-auto-stats/styles.css",
+      "bytes": 74051,
+      "sha256": "976a5984b692a2bfe1c04f1d1867151786321b044282ec196c9c51030c3ae29c"
+    },
+    {
+      "path": "payload/plugins/bz-reader/main.js",
+      "bytes": 3781560,
+      "sha256": "7580e01c3869f4a6a99e81a11e28917f5343f0b2a6c7c94c32a54e0d9b57ae52"
+    },
+    {
+      "path": "payload/plugins/bz-reader/manifest.json",
+      "bytes": 464,
+      "sha256": "039d6efca4c3f463d814195a8489666dd5bb80646755e8415fc84243c411765b"
+    },
+    {
+      "path": "payload/plugins/bz-reader/styles.css",
+      "bytes": 466624,
+      "sha256": "718fd082cc6586c40e4379ef82e3f871d8053253195f47ef2ba59a7d8586bd38"
+    },
+    {
+      "path": "payload/plugins/elton-reader-books/main.js",
+      "bytes": 5902221,
+      "sha256": "4d49283f5f24ed954cdb9656329758a4fd40f0bf7ad3b249060b746bd4774dad"
+    },
+    {
+      "path": "payload/plugins/elton-reader-books/manifest.json",
+      "bytes": 317,
+      "sha256": "dde3ee2c8807c4786e3324e3528d799626fecf2da5b5b76f41307182b6a1e367"
+    },
+    {
+      "path": "payload/plugins/elton-reader-books/styles.css",
+      "bytes": 158994,
+      "sha256": "dcbcd11d471f14287fedb923bae6b6c19c0ecb7ced954ca91ed98045c68a6aaf"
+    },
+    {
+      "path": "payload/plugins/novel-reader/main.js",
+      "bytes": 136291,
+      "sha256": "c7d77f0169b36061d76772e46bb3998c786657a5a25b6c52e30b25ca759dbf0c"
+    },
+    {
+      "path": "payload/plugins/novel-reader/manifest.json",
+      "bytes": 271,
+      "sha256": "7a680ecbc39adb3f33f3c5531489f7e9cd96e9e699a8bf5843833d49406ba6a3"
+    },
+    {
+      "path": "payload/plugins/novel-reader/styles.css",
+      "bytes": 12775,
+      "sha256": "606171a98ed6956bff3e59f05a3d5bd86dae919104596a847049ae8434e0e203"
+    },
+    {
+      "path": "README_先读我_V28.txt",
+      "bytes": 5668,
+      "sha256": "f8cc59ab6c384f641d2a6ba7f857a65d03c3ffc81569c123b19dc45c86510b54"
+    },
+    {
+      "path": "template/.obsidian/app.json",
+      "bytes": 38,
+      "sha256": "b47654d29f2e31993e25208a17cfe7aa2863c9bb56a41af51e435d1d06ded881"
+    },
+    {
+      "path": "template/.obsidian/appearance.json",
+      "bytes": 30,
+      "sha256": "6cdc9688b92845b09d30158cb97257844d05a7ea41d1603738127950efde12a2"
+    },
+    {
+      "path": "template/.obsidian/plugins/elton-reader-books/data.json",
+      "bytes": 369,
+      "sha256": "7b60862ba89a5c9e645977e6992516712f4e52b5cdaa9037180bb807e9009946"
+    },
+    {
+      "path": "template/.obsidian/workspace.json",
+      "bytes": 331,
+      "sha256": "1e171b7145f357f92236f6aaf1c4fe6e37ebf01101342fef56829885a9c63e04"
+    },
+    {
+      "path": "分享包验收说明_V28.txt",
+      "bytes": 1503,
+      "sha256": "4b91deb424ff52423b30da57c8187f4c672b7910741739c4a2e0a280a0d9ad7a"
+    },
+    {
+      "path": "功能说明_V28.txt",
+      "bytes": 7607,
+      "sha256": "996d402713052e6a948823bc71f091ccafe696df4058479cd8f5bf405784cc88"
+    },
+    {
+      "path": "第三方程序与来源_V28.txt",
+      "bytes": 1052,
+      "sha256": "3804295d1fd2bcfc8f26fd80785f4682de4223a7fdd97913244bc92ee1377ce3"
+    }
+  ]
+}
