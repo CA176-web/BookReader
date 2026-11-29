@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="48" viewBox="0 0 148 48" role="img" aria-label="使用说明">
+  <rect x=".5" y=".5" width="147" height="47" rx="9" fill="#f5f3ec" stroke="#d6d8cd"/>
+  <path d="M19 15c4-1 7-1 10 2 3-3 6-3 10-2v18c-4-1-7-1-10 2-3-3-6-3-10-2zm10 2v18" fill="none" stroke="#285c43" stroke-width="1.7" stroke-linejoin="round"/>
+  <text x="49" y="29.5" fill="#27382e" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="16" font-weight="600">使用说明</text>
+</svg>
